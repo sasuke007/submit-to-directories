@@ -2,7 +2,7 @@
   "version": "1.0.0",
   "generated": "2026-09-23",
   "data_note": "Directory attributes and statuses are historical research from one product campaign. Recheck current eligibility and keep your product outcomes in a separate local ledger.",
-  "total": 2823,
+  "total": 2824,
   "directories": [
     {
       "domain": "chrome.google.com",
@@ -45171,6 +45171,22 @@
       "account_required": false,
       "submission_url": "https://zumvu.com/directory/submit-listing.zvx",
       "last_verified": "2026-09-09"
+    },
+    {
+      "domain": "mcpmails.com",
+      "name": "MCPMails Open Directory",
+      "dr": null,
+      "category": "ai",
+      "tier": 1,
+      "status": "vetted",
+      "dofollow": true,
+      "free": true,
+      "badge_required": false,
+      "access": "open",
+      "method": "form+api+mcp",
+      "account_required": false,
+      "submission_url": "https://mcpmails.com/directory/submit",
+      "last_verified": "2026-12-26"
     }
   ]
 }
