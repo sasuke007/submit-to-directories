@@ -7926,18 +7926,18 @@
     },
     {
       "domain": "rankinpublic.xyz",
-      "name": "Boost DR now",
-      "dr": 50,
+      "name": "RankInPublic",
+      "dr": 55,
       "category": "general",
       "tier": 2,
-      "status": "unvetted",
-      "dofollow": null,
+      "status": "verified",
+      "dofollow": true,
       "free": null,
       "badge_required": false,
       "access": "unknown",
       "method": "paid-only",
       "account_required": false,
-      "submission_url": "https://rankinpublic.xyz/directory-submission-service",
+      "submission_url": "https://rankinpublic.xyz/agents",
       "last_verified": ""
     },
     {
