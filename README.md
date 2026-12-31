@@ -2,7 +2,7 @@
 
 An agent skill that helps submit a software product to relevant directories. It starts by asking for the product URL, reads the site and logo, asks which email to use, then works through free listings. It tracks submissions and hands CAPTCHA, sign-in, and verification steps to the user in a shared browser.
 
-The bundled catalog contains 2,823 historical directory records. Its ratings, costs, access methods, and link attributes can change; the agent checks each site before submitting. A listing or backlink does not guarantee a Domain Rating increase.
+The bundled catalog contains 2,824 directory records. Its ratings, costs, access methods, and link attributes can change; the agent checks each site before submitting. A listing or backlink does not guarantee a Domain Rating increase.
 
 ## Install with npx
 
